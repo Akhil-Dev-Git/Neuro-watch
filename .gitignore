@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.pkl
+*.pth
+*.pt
+datasets/
+saved_precisions/
+user_profiles/
+neurowatch_auth.db
